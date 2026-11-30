@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Checkout do repositório
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Baixar contribuições públicas e privadas via GraphQL
         env:
@@ -49,7 +49,7 @@ jobs:
           mv github-wave.svg dist/github-wave.svg
 
       - name: Publicar SVG na branch output
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
