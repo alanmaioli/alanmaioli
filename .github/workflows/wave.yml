@@ -3,7 +3,7 @@ name: Generate Quantum Wave Scattering
 
 on:
   schedule:
-    - cron: "0 3 * * *" # Meia-noite no horário de Brasília (UTC-3)
+    - cron: "0 12 * * *" # Meia-noite no horário de Brasília (UTC-3)
   workflow_dispatch:
   push:
     branches:
